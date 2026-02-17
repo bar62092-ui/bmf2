@@ -1,0 +1,7 @@
+{
+  "name": "BMFlow AI",
+  "description": "Complete management system for Bars & Grocery stores (Mercearia). Features POS (Comandas), Inventory, Financial control, and AI-powered tools for image analysis and editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
